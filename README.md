@@ -38,6 +38,6 @@ To evaluate the solver across a dataset with a fixed time limit:
 ```bash
 python runner.py --solver 2dnesting.py --dataset train --limit 12 --time-limit 110
 ```
-Project Files:
-2dnesting.py – Main solver for 2D irregular nesting optimization.
-runner.py – Runs and evaluates multiple test cases in parallel.
+### Project Files:
+- 2dnesting.py – Main solver for 2D irregular nesting optimization.
+- runner.py – Runs and evaluates multiple test cases in parallel.
