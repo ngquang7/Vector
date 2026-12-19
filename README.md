@@ -26,9 +26,9 @@ pip install numpy shapely
 
 ## Usage
 ### Run a Single Test Case
-The following command runs test case set_000000.json from the train directory and saves the ouput as set_00000_ouput.json.
+The following command runs test case set_000000.json from the train directory and saves the ouput as set_000000_ouput.json.
 ```bash
-python 2dnesting.py train\set_000000.json set_00000_output.json --time 100
+python 2dnesting.py train\set_000000.json set_000000_output.json --time 100
 ```
 Note: If python is not recognized, try using py instead.
 
